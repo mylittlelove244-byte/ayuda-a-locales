@@ -61,10 +61,13 @@
 <div class="max-w-md mx-auto px-3 py-2 flex items-center justify-between gap-2">
 <!-- Brand -->
 <a aria-label="Inicio" class="flex items-center gap-1.5 min-w-0" href="#">
-<div class="w-7 h-7 rounded-full bg-white border border-brand-sand flex items-center justify-center shrink-0 text-brand-petrol">
-<svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-<path stroke-linecap="round" stroke-linejoin="round" d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path>
-<path stroke-linecap="round" stroke-linejoin="round" d="m9 11 2 2 4-4"></path>
+<div class="w-9 h-9 rounded-full bg-white border border-brand-sand flex items-center justify-center shrink-0" aria-hidden="true">
+<svg class="w-7 h-7" fill="none" viewBox="0 0 48 48" role="img" aria-label="Ayuda a locales">
+<g stroke="#C9A86A" stroke-width="1.6" stroke-linecap="round"><path d="M24 4v4M33 6l-1.5 3.5M40 12l-3.5 1.5M42 20h-4"/><path d="M17 15a11 11 0 0 1 15 9"/></g>
+<path d="M27 13a8 8 0 0 1 8 8c0 6-8 15-8 15S19 27 19 21a8 8 0 0 1 8-8z" stroke="#17414F" stroke-width="1.8" stroke-linejoin="round"/>
+<circle cx="27" cy="21" r="3" stroke="#C9A86A" stroke-width="1.6"/>
+<g stroke="#17414F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 34c5-2 9-6 11-12"/><path d="M13 27c-3 0-5-1.5-6-4 3 0 5 1.5 6 4zM16 22c-2.5-1.5-3.5-4-3-7 2.5 1.5 3.5 4 3 7zM11 31c-3 .5-5.5-.5-7-2.5 3-.5 5.5.5 7 2.5z"/></g>
+<g stroke="#17414F" stroke-width="1.6" stroke-linecap="round"><path d="M31 33c3-1.5 6-1.5 9 0M31 38c3-1.5 6-1.5 9 0"/></g>
 </svg>
 </div>
 <div class="min-w-0">
@@ -611,15 +614,15 @@
 </div>
 <div class="divide-y divide-brand-creamSoft text-[14px]">
 <div class="py-2.5 flex justify-between items-center text-brand-petrol bg-brand-cream/50 px-2 rounded">
-<span class="font-medium" data-i18n="schedWeekdays">De lunes a viernes</span>
-<span class="font-semibold text-brand-charcoal">09:30 – 16:00</span>
+<span class="font-medium" data-i18n="schedMonThu">De lunes a jueves</span>
+<span class="font-semibold text-brand-charcoal">09:30 – 15:30</span>
+</div>
+<div class="py-2.5 flex justify-between items-center text-brand-petrol px-2">
+<span class="font-medium" data-i18n="schedFriday">Viernes</span>
+<span class="font-semibold text-brand-charcoal">09:30 – 14:30</span>
 </div>
 <div class="py-2.5 flex justify-between items-center text-[#8C9B9F] px-2">
-<span data-i18n="schedSaturday">Sábado</span>
-<span class="italic text-xs uppercase tracking-wide" data-i18n="schedClosed">Cerrado</span>
-</div>
-<div class="py-2.5 flex justify-between items-center text-[#8C9B9F] px-2">
-<span data-i18n="schedSunday">Domingo</span>
+<span data-i18n="schedWeekendHolidays">Sábados, domingos y festivos</span>
 <span class="italic text-xs uppercase tracking-wide" data-i18n="schedClosed">Cerrado</span>
 </div>
 </div>
@@ -905,9 +908,9 @@
       srv6Btn: "Consultar mantenimiento web",
       schedTitle: "Horario de Atención",
       schedSubtitle: "Atención telefónica y presencial",
-      schedWeekdays: "De lunes a viernes",
-      schedSaturday: "Sábado",
-      schedSunday: "Domingo",
+      schedMonThu: "De lunes a jueves",
+      schedFriday: "Viernes",
+      schedWeekendHolidays: "Sábados, domingos y festivos",
       schedClosed: "Cerrado",
       contactCardTitle: "Ubicación y Contacto",
       lblPhone: "TELÉFONO DIRECTO",
@@ -1058,9 +1061,9 @@
       srv6Btn: "Inquire website maintenance",
       schedTitle: "Opening Hours",
       schedSubtitle: "Phone and in-person assistance",
-      schedWeekdays: "Monday to Friday",
-      schedSaturday: "Saturday",
-      schedSunday: "Sunday",
+      schedMonThu: "Monday to Thursday",
+      schedFriday: "Friday",
+      schedWeekendHolidays: "Saturdays, Sundays and holidays",
       schedClosed: "Closed",
       contactCardTitle: "Location & Contact",
       lblPhone: "DIRECT PHONE",
@@ -1211,9 +1214,9 @@
       srv6Btn: "Узнать о техподдержке",
       schedTitle: "График работы",
       schedSubtitle: "Консультации по телефону и встречи",
-      schedWeekdays: "С понедельника по пятницу",
-      schedSaturday: "Суббота",
-      schedSunday: "Воскресенье",
+      schedMonThu: "С понедельника по четверг",
+      schedFriday: "Пятница",
+      schedWeekendHolidays: "Суббота, воскресенье и праздники",
       schedClosed: "Выходной",
       contactCardTitle: "Контакты и локация",
       lblPhone: "ПРЯМОЙ ТЕЛЕФОН",
@@ -1364,9 +1367,9 @@
       srv6Btn: "Дізнатися про підтримку",
       schedTitle: "Графік роботи",
       schedSubtitle: "Телефонні дзвінки та особисті зустрічі",
-      schedWeekdays: "З понеділка по п'ятницю",
-      schedSaturday: "Субота",
-      schedSunday: "Неділя",
+      schedMonThu: "З понеділка по четвер",
+      schedFriday: "П'ятниця",
+      schedWeekendHolidays: "Субота, неділя та свята",
       schedClosed: "Зачинено",
       contactCardTitle: "Контакти та локація",
       lblPhone: "ПРЯМИЙ ТЕЛЕФОН",
